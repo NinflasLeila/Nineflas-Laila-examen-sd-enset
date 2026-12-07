@@ -5,3 +5,6 @@ services:
     ports:
       - "8024:8024"
       - "8124:8124"
+    environment:
+      - AXONIQ_AXONSERVER_AUTOCLUSTER_FIRST=localhost
+      - AXONIQ_AXONSERVER_AUTOCLUSTER_CONTEXTS=default
